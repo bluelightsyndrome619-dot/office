@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>株式会社TUMUGI｜専門家の言葉を、すべての人の言葉へ紡ぐ。</title>
+  <meta name="description" content="株式会社TUMUGI（仮）は、専門家の説明をAIでわかりやすい言葉へ翻訳するコミュニケーションテック企業です。医療領域の「MediKataru」「MediKataru for pet」から事業を開始します。">
+  <meta name="theme-color" content="#14213d">
+  <meta property="og:title" content="株式会社TUMUGI｜専門家の言葉を、すべての人の言葉へ紡ぐ。">
+  <meta property="og:description" content="専門家の言葉を、すべての人が理解できる言葉へ。まずは医療から。MediKataru / MediKataru for pet を提供します。">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へスキップ</a>
+
+  <!-- ========== Header ========== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="TUMUGI トップへ">
+        <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M6 28 C14 8, 26 8, 34 28" fill="none" stroke="url(#lg1)" stroke-width="3" stroke-linecap="round"/>
+          <path d="M6 12 C14 32, 26 32, 34 12" fill="none" stroke="url(#lg2)" stroke-width="3" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="lg1" x1="0" x2="1"><stop offset="0" stop-color="#2f6bff"/><stop offset="1" stop-color="#14b8a6"/></linearGradient>
+            <linearGradient id="lg2" x1="0" x2="1"><stop offset="0" stop-color="#c4521f"/><stop offset="1" stop-color="#f2b277"/></linearGradient>
+          </defs>
+        </svg>
+        <span class="logo__text">TUMUGI</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="メインナビゲーション">
+        <ul class="nav__list">
+          <li><a href="#mission">MVV</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#strategy">Strategy</a></li>
+          <li><a href="#trust">Trust</a></li>
+          <li><a href="#board">Board</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#company">Company</a></li>
+        </ul>
+        <a href="#contact" class="btn btn--primary btn--sm nav__cta">お問い合わせ</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== Hero ========== -->
+    <section class="hero" id="top">
+      <canvas class="hero__canvas" id="threadCanvas" aria-hidden="true"></canvas>
+      <div class="container hero__inner">
+        <p class="hero__eyebrow"><span class="dot"></span>Expert Communication Company</p>
+        <h1 class="hero__title">
+          <span class="line">専門家の言葉を、</span>
+          <span class="line">すべての人の言葉へ<em>紡ぐ</em>。</span>
+        </h1>
+        <p class="hero__lead">
+          大切な説明ほど、専門用語に阻まれて届かない――。<br class="pc-only">
+          TUMUGIは、専門家の説明をAIでやさしい言葉に翻訳し、<br class="pc-only">
+          人と専門家のあいだに「理解の糸」を紡ぐ会社です。まずは、医療から。
+        </p>
+        <div class="hero__actions">
+          <a href="#services" class="btn btn--primary">サービスを見る<span class="arrow" aria-hidden="true">→</span></a>
+          <a href="#contact" class="btn btn--ghost">導入・協業のご相談</a>
+        </div>
+
+        <ul class="hero__products" aria-label="提供サービス">
+          <li>
+            <a href="https://bluelightsyndrome619-dot.github.io/petLP/" target="_blank" rel="noopener noreferrer" class="chip chip--pet">
+              <span class="chip__badge">提供中</span>MediKataru for pet<span class="ext" aria-hidden="true">↗</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://bluelightsyndrome619-dot.github.io/second/" target="_blank" rel="noopener noreferrer" class="chip chip--human">
+              <span class="chip__badge">実証準備中</span>MediKataru<span class="ext" aria-hidden="true">↗</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+      <a href="#mission" class="hero__scroll" aria-label="下へスクロール"><span>Scroll</span></a>
+    </section>
+
+    <!-- ========== Mission / Vision / Value ========== -->
+    <section class="section mission" id="mission">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__en">Mission / Vision / Value</p>
+          <h2 class="section-head__ja">私たちが紡ぎたいもの</h2>
+          <p class="section-head__lead">医療から始め、法律・行政・金融など、<br class="pc-only">「専門家の説明」が人生を左右するあらゆる場面へ。</p>
+        </header>
+
+        <div class="mv">
+          <article class="mv__item reveal">
+            <p class="mv__label">Mission <span>使命</span></p>
+            <p class="mv__text">専門家の言葉を、<br>すべての人が理解できる言葉へ紡ぐ。</p>
+            <p class="mv__desc">医師、獣医師、弁護士――。専門家の説明は、受け取る人に「伝わって」はじめて価値になります。私たちはAIとテクノロジーで、その最後の一歩を埋めます。</p>
+          </article>
+          <article class="mv__item reveal">
+            <p class="mv__label">Vision <span>目指す社会</span></p>
+            <p class="mv__text">誰もが、自分に関わる大切な説明を<br>理解し、納得して選べる社会へ。</p>
+            <p class="mv__desc">知識や立場の差で、取り残される人をなくしたい。本人と家族が同じ理解に立ち、専門家と対等に対話できる社会をつくります。</p>
+          </article>
+        </div>
+
+        <p class="values__title reveal">Value <span>行動指針</span></p>
+        <div class="values">
+          <article class="value reveal">
+            <span class="value__num">01</span>
+            <p class="value__en">Understood, not just Told</p>
+            <h3>「伝えた」ではなく「伝わった」まで</h3>
+            <p>説明したかどうかではなく、相手が理解し、次の行動に移れたかをゴールにします。専門用語には意味を添え、やるべきことまで示します。</p>
+          </article>
+          <article class="value reveal">
+            <span class="value__num">02</span>
+            <p class="value__en">Expert in the Loop</p>
+            <h3>AIの隣に、いつも専門家を</h3>
+            <p>AIは専門家の代わりではなく、専門家の言葉を届ける道具です。医療なら医師、法律なら弁護士――各領域の専門家とともに品質を担保します。</p>
+          </article>
+          <article class="value reveal">
+            <span class="value__num">03</span>
+            <p class="value__en">Trust by Design</p>
+            <h3>信頼は、設計でつくる</h3>
+            <p>病歴も、法的な悩みも、人生で最も繊細な情報です。預かる情報は最小限に、記録にないことは書かない。信頼を仕組みとして組み込みます。</p>
+          </article>
+          <article class="value reveal">
+            <span class="value__num">04</span>
+            <p class="value__en">Weave Small, Reach Wide</p>
+            <h3>小さく紡ぎ、広く届ける</h3>
+            <p>一本の糸から布が生まれるように、確かな一歩を積み重ねます。ペット、人の医療、そして他の専門領域へ。検証した価値だけを広げていきます。</p>
+          </article>
+        </div>
+
+        <div class="domains reveal" aria-label="対象領域の広がり">
+          <p class="domains__label">Domains</p>
+          <ol class="domains__list">
+            <li class="is-active"><span class="domains__tag">Now</span>ペット医療</li>
+            <li class="is-next"><span class="domains__tag">Next</span>人の医療・介護</li>
+            <li><span class="domains__tag">Future</span>法律</li>
+            <li><span class="domains__tag">Future</span>行政・福祉</li>
+            <li><span class="domains__tag">Future</span>金融・保険 ほか</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Problem ========== -->
+    <section class="section problem" id="problem">
+      <div class="container problem__inner">
+        <div class="problem__text reveal">
+          <p class="section-head__en">Why We Exist</p>
+          <h2 class="problem__title">説明の「その後」に、<br>理解の空白がある。</h2>
+          <p>
+            専門家の説明は、その場で完結しがちです。しかし本当に大切なのは、家に帰ってから家族と共有し、
+            日々の行動につなげ、次の相談で正確に伝えること。その最たる例が医療です。TUMUGIはこの<strong>「説明の後」</strong>を支えるプロダクトをつくります。
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat reveal">
+            <p class="stat__num"><span class="count" data-to="40">40</span><span class="tilde">〜</span><span class="count" data-to="80">80</span><small>%</small></p>
+            <p class="stat__label">医療者からの説明のうち、<br>患者が直後に忘れてしまう割合</p>
+          </div>
+          <div class="stat reveal">
+            <p class="stat__num"><span>約</span><span class="count" data-to="35">35</span><small>%</small></p>
+            <p class="stat__label">2040年に見込まれる<br>65歳以上人口の割合</p>
+          </div>
+        </div>
+      </div>
+      <p class="container source">
+        出典：Kessels RPC. “Patients’ memory for medical information.” <i>J R Soc Med.</i> 2003;96(5):219–222. ／ 高齢化率はMediKataruサービスサイト掲載の厚生労働省資料に基づく推計値。
+      </p>
+    </section>
+
+    <!-- ========== Services ========== -->
+    <section class="section services" id="services">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__en">Services</p>
+          <h2 class="section-head__ja">提供サービス</h2>
+          <p class="section-head__lead">ひとつの技術を、ペットと人の両方の医療コミュニケーションへ。</p>
+        </header>
+
+        <div class="product-grid">
+          <!-- Pet -->
+          <article class="product product--pet reveal">
+            <div class="product__top">
+              <span class="product__status">Phase 1 ／ 提供中</span>
+              <div class="product__icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64"><g fill="currentColor"><ellipse cx="20" cy="26" rx="5" ry="6.5"/><ellipse cx="28.5" cy="18" rx="5" ry="6.5"/><ellipse cx="38" cy="18" rx="5" ry="6.5"/><ellipse cx="46" cy="26" rx="5" ry="6.5"/><path d="M33 30c-8 0-14 7-14 13 0 4 3 6 7 6 3 0 5-1.5 7-1.5s4 1.5 7 1.5c4 0 7-2 7-6 0-6-6-13-14-13z"/></g></svg>
+              </div>
+              <h3 class="product__name">MediKataru <span>for pet</span></h3>
+              <p class="product__catch">動物病院の説明を、家族の言葉に。</p>
+            </div>
+            <p class="product__desc">
+              獣医師の説明を録音するだけで、AIが「大事なこと」「おうちですること」「これからの予定」に整理。
+              毎日の体調記録から受診前の経過まとめを作り、LINEで家族とも共有できます。
+            </p>
+            <ul class="product__features">
+              <li>録音・文字入力からやさしく要約</li>
+              <li>専門用語に意味を添えて表示</li>
+              <li>食欲・体重・水・排泄などの毎日の記録</li>
+              <li>受診前の「日々の経過のまとめ」</li>
+              <li>LINE・メールで家族に共有</li>
+            </ul>
+            <p class="product__meta">対象：飼い主・ご家族・動物病院 ／ 犬・猫・うさぎ・鳥・小動物</p>
+            <a href="https://bluelightsyndrome619-dot.github.io/petLP/" target="_blank" rel="noopener noreferrer" class="btn btn--pet">
+              サービスサイトへ<span class="ext" aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <!-- Human -->
+          <article class="product product--human reveal">
+            <div class="product__top">
+              <span class="product__status">Phase 2 ／ 実証（PoC）パートナー募集中</span>
+              <div class="product__icon" aria-hidden="true">
+                <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22h36v22a6 6 0 0 1-6 6H20a6 6 0 0 1-6-6z"/><path d="M32 28v14M25 35h14"/><path d="M24 22v-4a8 8 0 0 1 16 0v4"/></svg>
+              </div>
+              <h3 class="product__name">MediKataru</h3>
+              <p class="product__catch">医療を、わかる言葉で。次の医療へ。</p>
+            </div>
+            <p class="product__desc">
+              医師・看護師の説明を音声からAIが文字起こしし、患者さん・ご家族にわかる言葉へ翻訳。
+              患者・家族モードと医療者モードを切り替えられる「Dual Summary」で、引き継ぎにも活用できます。
+            </p>
+            <ul class="product__features">
+              <li>平易な言葉への翻訳・要約</li>
+              <li>Dual Summary（患者・家族／医療者）</li>
+              <li>許可した家族との共有</li>
+              <li>医師監修の言い換え辞書（Doctor in the Loop）</li>
+              <li>経過を時系列で蓄積する「Medical Story」構想</li>
+            </ul>
+            <p class="product__meta">対象：患者・ご家族・医療機関・訪問看護・介護事業者</p>
+            <a href="https://bluelightsyndrome619-dot.github.io/second/" target="_blank" rel="noopener noreferrer" class="btn btn--human">
+              サービスサイトへ<span class="ext" aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Strategy ========== -->
+    <section class="section strategy" id="strategy">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__en">Strategy &amp; Roadmap</p>
+          <h2 class="section-head__ja">ペットから始め、人の医療へ。</h2>
+          <p class="section-head__lead">
+            私たちの本丸は、人の医療コミュニケーションを変える<strong>MediKataru</strong>です。<br class="pc-only">
+            そこへ確実にたどり着くため、まず<strong>MediKataru for pet</strong>から事業を立ち上げます。
+          </p>
+        </header>
+
+        <div class="why">
+          <article class="why__item reveal">
+            <h3><span>01</span>規制対応を段階的に</h3>
+            <p>人の医療領域は、医療情報の取り扱いや医療機器プログラムに関する規制への慎重な対応が欠かせません。飼い主向けの記録・説明支援から始めることで、品質管理と情報管理の体制を先に磨き込みます。</p>
+          </article>
+          <article class="why__item reveal">
+            <h3><span>02</span>使いやすさを現場で検証</h3>
+            <p>利用者のITリテラシーは一様ではありません。インストール不要のWebアプリ、大きな文字、読み上げ機能など、「誰でも使える」UIを飼い主さんとの実利用で検証し、人向けへ還元します。</p>
+          </article>
+          <article class="why__item reveal">
+            <h3><span>03</span>共通エンジンで横展開</h3>
+            <p>「録音 → 翻訳 → 共有 → 経過まとめ」というコア体験は、人とペット、さらには法律相談などでも共通です。ペット領域で鍛えたAI要約・言い換え辞書の運用ノウハウを、MediKataru、そして他の専門領域へ展開します。</p>
+          </article>
+        </div>
+
+        <ol class="roadmap">
+          <li class="roadmap__step reveal is-current">
+            <p class="roadmap__phase">Phase 1</p>
+            <h3>MediKataru for pet 事業化</h3>
+            <p>飼い主向けサービスの提供・改善。動物病院との連携を拡大し、利用データから品質指標を確立。</p>
+          </li>
+          <li class="roadmap__step reveal">
+            <p class="roadmap__phase">Phase 2</p>
+            <h3>MediKataru 実証（PoC）</h3>
+            <p>医療機関・訪問看護ステーション・介護事業者と実証を実施。医療安全と運用フローを検証。</p>
+          </li>
+          <li class="roadmap__step reveal">
+            <p class="roadmap__phase">Phase 3</p>
+            <h3>Medical Story へ</h3>
+            <p>外来・入院・退院・在宅の説明を時系列でつなぎ、本人・家族・医療者が同じ物語を共有できる基盤へ。</p>
+          </li>
+          <li class="roadmap__step reveal">
+            <p class="roadmap__phase">Phase 4</p>
+            <h3>専門領域の横展開</h3>
+            <p>翻訳エンジンと「Expert in the Loop」の運用モデルを、法律・行政・金融など非医療の専門領域へ展開。</p>
+          </li>
+        </ol>
+        <p class="note">※ ロードマップは現時点の計画であり、今後変更となる場合があります。</p>
+      </div>
+    </section>
+
+    <!-- ========== Trust ========== -->
+    <section class="section trust" id="trust">
+      <div class="container">
+        <header class="section-head section-head--light reveal">
+          <p class="section-head__en">Trust &amp; Safety</p>
+          <h2 class="section-head__ja">専門情報を扱う会社としての約束</h2>
+        </header>
+        <div class="trust-grid">
+          <article class="trust-card reveal">
+            <h3>同意ファースト</h3>
+            <p>録音は、医師・獣医師やスタッフの了承を確認しなければ記録に進めない設計です。</p>
+          </article>
+          <article class="trust-card reveal">
+            <h3>データは手元に</h3>
+            <p>記録や写真は端末内に保存。AIへの送信は、利用者が操作したときに限定します。</p>
+          </article>
+          <article class="trust-card reveal">
+            <h3>書かない勇気</h3>
+            <p>記録にない診断名・薬・数値は生成しない方針。数値計算はAIではなくアプリが行います。</p>
+          </article>
+          <article class="trust-card reveal">
+            <h3>診断の代わりではない</h3>
+            <p>まとめはAIによる下書きです。最終的な判断は必ず医療者にご確認いただくよう明示します。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== Board ========== -->
+    <section class="section board" id="board">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__en">Board Members</p>
+          <h2 class="section-head__ja">役員紹介</h2>
+        </header>
+        <div class="board-grid">
+          <article class="member reveal">
+            <div class="member__avatar" aria-hidden="true"><span>山</span></div>
+            <p class="member__role">代表取締役 CEO</p>
+            <h3 class="member__name">山田 和幸</h3>
+            <p class="member__en">Kazuyuki Yamada</p>
+            <p class="member__bio">経営全体の統括、事業戦略・資本政策を担当。MediKataruの社会実装に向けた全体設計を率いる。</p>
+          </article>
+          <article class="member reveal">
+            <div class="member__avatar" aria-hidden="true"><span>太</span></div>
+            <p class="member__role">取締役 CMO</p>
+            <h3 class="member__name">太田 啓介</h3>
+            <p class="member__en">Keisuke Ota</p>
+            <p class="member__bio">マーケティング・ブランド戦略を担当。飼い主・動物病院へのサービス浸透と、パートナー開拓を推進する。</p>
+          </article>
+          <article class="member reveal">
+            <div class="member__avatar" aria-hidden="true"><span>鶴</span></div>
+            <p class="member__role">取締役</p>
+            <h3 class="member__name">鶴田 加奈子</h3>
+            <p class="member__en">Kanako Tsuruta</p>
+            <p class="member__bio">経営管理・ガバナンスを担当。医療情報を扱う企業としての体制づくりと、事業運営基盤の整備を担う。</p>
+          </article>
+        </div>
+        <p class="note">※ 担当領域は仮置きです。経歴・写真は準備中です。</p>
+      </div>
+    </section>
+
+    <!-- ========== News ========== -->
+    <section class="section news" id="news">
+      <div class="container news__inner">
+        <header class="section-head section-head--left reveal">
+          <p class="section-head__en">News</p>
+          <h2 class="section-head__ja">お知らせ</h2>
+        </header>
+        <ul class="news-list reveal">
+          <li><time datetime="2026-12-08">2026.12.08</time><span class="tag">Corporate</span><p>コーポレートサイトを公開しました。</p></li>
+          <li><time datetime="2026-11-13">2026.11.13</time><span class="tag tag--pet">Product</span><p>「MediKataru for pet」サービスサイトを更新しました。</p></li>
+          <li><time datetime="2026-10-01">2026.10.01</time><span class="tag tag--human">Product</span><p>「MediKataru」実証（PoC）パートナーの募集を開始しました。</p></li>
+        </ul>
+      </div>
+      <p class="container note">※ お知らせの内容・日付は仮置きです。</p>
+    </section>
+
+    <!-- ========== Company ========== -->
+    <section class="section company" id="company">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="section-head__en">Company</p>
+          <h2 class="section-head__ja">会社概要</h2>
+        </header>
+        <dl class="company-table reveal">
+          <div><dt>社名</dt><dd>株式会社TUMUGI（仮）<br><span class="en">TUMUGI Inc.</span></dd></div>
+          <div><dt>設立</dt><dd>2027年4月（予定）</dd></div>
+          <div><dt>代表者</dt><dd>代表取締役 CEO　山田 和幸</dd></div>
+          <div><dt>役員</dt><dd>取締役 CMO　太田 啓介<br>取締役　鶴田 加奈子</dd></div>
+          <div><dt>所在地</dt><dd>〒100-0005<br>東京都千代田区丸の内0-0-0 TUMUGIビル 5F（仮）</dd></div>
+          <div><dt>事業内容</dt><dd>専門家と生活者のコミュニケーションを支援するAIサービスの企画・開発・運営<br>・MediKataru for pet（ペット医療向け）<br>・MediKataru（人の医療向け）</dd></div>
+          <div><dt>連絡先</dt><dd>TEL：03-0000-0000（平日 10:00〜18:00）<br>Mail：<a href="mailto:info@tumugi.example">info@tumugi.example</a></dd></div>
+        </dl>
+        <p class="note">※ 所在地・連絡先は仮の情報です。</p>
+      </div>
+    </section>
+
+    <!-- ========== Contact ========== -->
+    <section class="section contact" id="contact">
+      <div class="container contact__inner">
+        <div class="contact__intro reveal">
+          <p class="section-head__en">Contact</p>
+          <h2 class="contact__title">一緒に、<br>理解の糸を紡ぎませんか。</h2>
+          <p>サービス導入、実証（PoC）への参加、協業・出資、取材のご依頼など、お気軽にご相談ください。2営業日以内に担当者よりご連絡いたします。</p>
+          <ul class="contact__list">
+            <li><span>Mail</span><a href="mailto:info@tumugi.example">info@tumugi.example</a></li>
+            <li><span>Tel</span>03-0000-0000</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="contactForm" novalidate>
+          <div class="form__row">
+            <label for="type">お問い合わせ種別 <em>必須</em></label>
+            <select id="type" name="type" required>
+              <option value="">選択してください</option>
+              <option>MediKataru for pet について</option>
+              <option>MediKataru 実証（PoC）参加</option>
+              <option>協業・パートナーシップ</option>
+              <option>出資・IRについて</option>
+              <option>取材・メディア</option>
+              <option>その他</option>
+            </select>
+            <p class="form__error" aria-live="polite"></p>
+          </div>
+          <div class="form__grid">
+            <div class="form__row">
+              <label for="name">お名前 <em>必須</em></label>
+              <input id="name" name="name" type="text" autocomplete="name" required placeholder="山田 太郎">
+              <p class="form__error" aria-live="polite"></p>
+            </div>
+            <div class="form__row">
+              <label for="org">会社・団体名</label>
+              <input id="org" name="org" type="text" autocomplete="organization" placeholder="〇〇動物病院">
+            </div>
+          </div>
+          <div class="form__row">
+            <label for="email">メールアドレス <em>必須</em></label>
+            <input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com">
+            <p class="form__error" aria-live="polite"></p>
+          </div>
+          <div class="form__row">
+            <label for="message">お問い合わせ内容 <em>必須</em></label>
+            <textarea id="message" name="message" rows="5" required placeholder="ご相談内容をご記入ください"></textarea>
+            <p class="form__error" aria-live="polite"></p>
+          </div>
+          <div class="form__row form__row--check">
+            <label class="check">
+              <input type="checkbox" id="agree" name="agree" required>
+              <span><a href="#" class="js-privacy">個人情報の取り扱い</a>に同意する</span>
+            </label>
+            <p class="form__error" aria-live="polite"></p>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block">送信する<span class="arrow" aria-hidden="true">→</span></button>
+          <p class="form__note">※ 現在はデモフォームのため、実際には送信されません。</p>
+          <div class="form__done" id="formDone" role="status" hidden>
+            <p class="form__done-title">送信ありがとうございました。</p>
+            <p>内容を確認のうえ、担当者よりご連絡いたします。（デモ表示）</p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#top" class="logo logo--light">
+          <svg class="logo__mark" viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M6 28 C14 8, 26 8, 34 28" fill="none" stroke="#6ea0ff" stroke-width="3" stroke-linecap="round"/>
+            <path d="M6 12 C14 32, 26 32, 34 12" fill="none" stroke="#f2b277" stroke-width="3" stroke-linecap="round"/>
+          </svg>
+          <span class="logo__text">TUMUGI</span>
+        </a>
+        <p>専門家の言葉を、すべての人の言葉へ紡ぐ。</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <p class="footer__head">Services</p>
+          <ul>
+            <li><a href="https://bluelightsyndrome619-dot.github.io/petLP/" target="_blank" rel="noopener noreferrer">MediKataru for pet ↗</a></li>
+            <li><a href="https://bluelightsyndrome619-dot.github.io/second/" target="_blank" rel="noopener noreferrer">MediKataru ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__head">Company</p>
+          <ul>
+            <li><a href="#mission">Mission / Vision / Value</a></li>
+            <li><a href="#board">Board Members</a></li>
+            <li><a href="#company">会社概要</a></li>
+            <li><a href="#contact">お問い合わせ</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> TUMUGI Inc. (tentative)</p>
+      <a href="#top" class="to-top">Page Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Privacy modal -->
+  <dialog class="modal" id="privacyModal" aria-labelledby="privacyTitle">
+    <h2 id="privacyTitle">個人情報の取り扱いについて（仮）</h2>
+    <p>当社は、お問い合わせフォームでお預かりした個人情報を、お問い合わせへの回答およびご連絡のためにのみ利用し、法令に基づく場合を除き、ご本人の同意なく第三者に提供いたしません。</p>
+    <p>※ 本文は仮置きです。正式なプライバシーポリシーは設立時に掲載します。</p>
+    <button class="btn btn--primary btn--sm" id="privacyClose">閉じる</button>
+  </dialog>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
