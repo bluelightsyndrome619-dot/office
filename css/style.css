@@ -398,6 +398,9 @@ button { font: inherit; }
 .member__name { margin-top: 14px; font-family: var(--font-serif); font-weight: 600; font-size: 1.55rem; letter-spacing: .12em; }
 .member__en { font-family: var(--font-en); font-size: .82rem; color: var(--ink-3); letter-spacing: .1em; }
 .member__bio { margin-top: 18px; font-size: .9rem; color: var(--ink-2); text-align: left; }
+.member__cred { margin-top: 18px; font-size: .86rem; line-height: 1.8; color: var(--ink-2); }
+.member__cred span { display: inline-block; }
+@media (max-width: 480px) { .member__cred { font-size: .8rem; } }
 
 /* ---------- News ---------- */
 .news { background: var(--paper); }
