@@ -2,6 +2,13 @@
 
 株式会社TUMUGI（仮）のシングルページ・コーポレートサイトです。HTML / CSS / JavaScript のみで構成し、ビルド不要で動作します。
 
+## 公開URL
+
+- 本番: https://tumugi-inc.jp/ （GitHub Pages・独自ドメイン。DNS はお名前.com で管理）
+- GitHub Pages 既定URL: https://bluelightsyndrome619-dot.github.io/office/
+
+独自ドメインはリポジトリの Settings → Pages → Custom domain で設定する（保存するとルートに `CNAME` が自動コミットされる）。
+
 ## 構成
 
 ```
