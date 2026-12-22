@@ -6,6 +6,7 @@
 
 - 本番: https://tumugi-inc.jp/ （GitHub Pages・独自ドメイン。DNS はお名前.com で管理）
 - GitHub Pages 既定URL: https://bluelightsyndrome619-dot.github.io/office/
+- 製品ページ: MediKataru https://medikataru.tumugi-inc.jp/ （second リポジトリ）／ MediKataru for pet https://pet.tumugi-inc.jp/ （petLP リポジトリ）
 
 独自ドメインはリポジトリの Settings → Pages → Custom domain で設定する（保存するとルートに `CNAME` が自動コミットされる）。
 
