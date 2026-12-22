@@ -25,7 +25,7 @@ Hero / Mission・Vision・Value / Why We Exist / Services（MediKataru for pet�
 
 ## 仮置き情報（公開前に差し替え）
 
-- 社名・設立日・所在地・電話番号・メールアドレス（`info@tumugi.example`）
+- 社名・設立日・所在地・メールアドレス（`info@tumugi.example`）
 - 役員の担当領域・経歴・写真
 - お知らせの内容と日付
 - 個人情報の取り扱い文面
